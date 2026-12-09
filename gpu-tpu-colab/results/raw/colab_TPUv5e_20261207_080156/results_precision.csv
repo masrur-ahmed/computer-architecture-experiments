@@ -1,0 +1,4 @@
+run_id,platform,device_kind,n_devices,jax,flax,optax,python,colab_runtime,n,mode,max_abs_err,mean_abs_err,rel_fro_err
+TPU_v5_lite_20261207_080156,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261203-060057_RC00,2048,fp32-highest,9.935021449791748e-05,5.60327200058196e-06,1.716279587545051e-07
+TPU_v5_lite_20261207_080156,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261203-060057_RC00,2048,fp32-default,0.5477025981583452,0.08482133352954882,0.0023512419736713094
+TPU_v5_lite_20261207_080156,tpu,TPU v5 lite,1,0.11.2,0.12.12,0.2.9,3.13.18,release-colab-external-images_20261203-060057_RC00,2048,bf16,0.8993351473189364,0.10239714519538973,0.002874763383663296

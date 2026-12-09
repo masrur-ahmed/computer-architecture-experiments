@@ -1,0 +1,3 @@
+$ sudo taskset 0x1 ./kaslr
+[+] Direct physical map offset: 0xffff905c00000000
+exit=0
